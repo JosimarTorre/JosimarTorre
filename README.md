@@ -7,9 +7,19 @@ Meu objetivo é sempre garantir eficiência e clareza para a tomada de decisão.
 
 ---
 
-### 📊 Principais Repositórios
+## 📊 Principais Repositórios
 
-*(Espaço reservado para a adição dos projetos em breve...)*
+### 🌟 Projetos em Destaque
+
+| 🏷️ Nome do Projeto | 🔗 Repositório | 💻 Tecnologias | 📝 Impacto e Observações |
+| :--- | :--- | :--- | :--- |
+| ***insira o título*** | [Ver Código](#) | `*insira hardskill*` | *insira o resumo* |
+
+### 📂 Demais Projetos
+
+| 🏷️ Nome do Projeto | 🔗 Repositório | 💻 Tecnologias | 📝 Impacto e Observações |
+| :--- | :--- | :--- | :--- |
+| ***insira o título*** | [Ver Código](#) | `*insira hardskill*` | *insira o resumo* |
 
 ---
 
