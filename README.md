@@ -7,9 +7,21 @@ Meu objetivo é sempre garantir eficiência e clareza para a tomada de decisão.
 
 ---
 
-### 📊 Principais Repositórios
+## 📊 Principais Repositórios
 
-*(Espaço reservado para a adição dos projetos em breve...)*
+### 🌟 Projetos em Destaque 
+| 🏷️ Nome do Projeto | 🔗 Repositório | 💻 Tecnologias | 📝 Impacto e Observações |
+| :--- | :--- | :--- | :--- |
+| **Agente de IA para Auditoria de Reembolsos** | [Ver Código](#) | `Python` `LLMs` `SharePoint` | 🚧 *Em construção* – Agente de IA generativa desenvolvido para auditar faturas do setor de engenharia, prevenindo pagamentos em duplicidade no controle de CAPEX. |
+| **Dashboard Executivo de Monitoramento** | [Ver Painel](#) | `Power BI` `DAX` `SQL` | Modelagem dimensional e pipeline de dados para consolidar métricas de unidades. Utilizado semanalmente em reuniões de diretoria para tomada de decisão. |
+| **Automação de Triagem e Tracking de E-mails** | [Ver Fluxo](#) | `Power Automate` `SharePoint` | Automação corporativa que roteia e-mails recebidos para pastas específicas de trabalho e sincroniza status em tempo real via listas do SharePoint. |
+
+### 📂 Demais Projetos
+
+| 🏷️ Nome do Projeto | 🔗 Repositório | 💻 Tecnologias | 📝 Impacto e Observações |
+| :--- | :--- | :--- | :--- |
+| **Panorama da Saúde Pública em Recife** | [Ver Análise](#) | `Python` `Pandas` | Coleta, tratamento e visualização de dados abertos sobre a saúde pública municipal para embasamento de debates e políticas públicas. |
+| **Gestão Ambiental em São Lourenço da Mata** | [Ver Estudo](#) | `Excel` `Power BI` | Mapeamento de indicadores de sustentabilidade e investigação de dados públicos no município de São Lourenço da Mata - PE. |
 
 ---
 
