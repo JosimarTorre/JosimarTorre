@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá, eu sou Josimar Torre 
+**Data Analyst | Business Intelligence & Automação**
 
-<!--
-**JosimarTorre/JosimarTorre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atualmente sou pós-graduando em Análise de Dados e Inteligência Artificial pela CESAR School e aplico esse conhecimento diretamente na criação de soluções de alto impacto: desde a modelagem de dashboards executivos, automações de fluxos de trabalho, até o desenvolvimento de agentes de IA.
 
-Here are some ideas to get you started:
+Meu objetivo é sempre garantir eficiência e clareza para a tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📊 Principais Repositórios
+
+*(Espaço reservado para a adição dos projetos em breve...)*
+
+---
+
+### ⚙️ Tecnologias e Ferramentas
+
+**💻 Uso diário:**
+
+[![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F1C912?logo=power-bi&logoColor=fff)](#)
+[![DAX](https://img.shields.io/badge/DAX-F2C811?logo=powerbi&logoColor=black)](#)
+[![Power Query](https://img.shields.io/badge/Power_Query-50B848?logo=microsoftexcel&logoColor=fff)](#)
+[![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?logo=powerautomate&logoColor=fff)](#)
+
+**📚 Conhecimento básico:**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
+
+**🚀 Estudando / Aprofundando:**
+
+[![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white)](#)
+
+---
+
+### 📫 Como me encontrar
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/josimar-torre/)
+[![E-mail](https://img.shields.io/badge/Email-0078D4?logo=microsoftoutlook&logoColor=white)](mailto:josimar.torre@outlook.com)
